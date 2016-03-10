@@ -19,3 +19,8 @@ Notice that not all shapes (i.e., the shapes with less than 4 rotations) follow 
 # Unit testing:
 
 For every concrete class, code a matching unit test class (in a unit test project) to unit test its functionality. One of the advantages of coding to interfaces, as done in the design below, is that you can create test stubs (also called mocks or fakes) of interacting objects to facilitate your unit testing. For example, in the design below, the Blocks need a handle to an IBoard in order to validate if moves are permitted. Instead of instantiatiating a Board object and somehow filling it, you define and instantiate a FakeBoard which implements IBoard and that allows you to set up your test case situations more easily and with less dependencies on code that has not yet been tested.
+
+# Testing Models
+
+Below is a link to our models for shapes and various movements in a mockup.
+https://docs.google.com/spreadsheets/d/1RmDbPxlhicbynMhv0oSJJ8MbUjSQ5F6W8UmVPEzYNys/edit?usp=sharing 
